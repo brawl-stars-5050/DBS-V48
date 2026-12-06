@@ -3,7 +3,7 @@ This is a fork from original BSDS by [risporce](https://github.com/risporce)
 
 # links
 
-zip: https://github.com/brawl-stars-5050/DBS-V48/raw/refs/heads/main/DBS-V48.zip
+zip: https://github.com/brawl-stars-5050/DBS-V48/archive/refs/heads/main.zip
 
 apk: https://www.mediafire.com/file/45lzlyi09f1tks4/DBS.apk/file
 
